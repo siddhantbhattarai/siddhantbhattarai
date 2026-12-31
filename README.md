@@ -24,15 +24,15 @@ automate delivery pipelines, and build offensive security tooling.
 <br>
 
 <!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
-## About
+## Who Am I?
 
-I work across the whole lifecycle — architecting secure AWS and Azure environments, embedding
-security controls into the delivery pipeline, and writing the tooling that proves a system is
-actually secure rather than assumed to be.
+I would describe myself as someone who is constantly evolving, curious about the world, and never entirely satisfied with what I already know. I value independent thinking, personal growth, and understanding things beyond the surface.
 
-I help organizations build scalable, resilient, and security-first environments across
-**AWS, Azure, Kubernetes, Linux, and Windows Server** infrastructures — and I teach the same
-material to engineers moving into cloud and security roles.
+I'm naturally analytical, observant, and quite particular about the things I care about. I appreciate meaningful conversations, honesty, and people who challenge the way I think. I believe in questioning things rather than simply accepting them.
+
+I don't think a person should be defined by their profession, possessions, or achievements. Those are just parts of life, not the entirety of who someone is.
+
+I'm still figuring things out, learning from experiences, and working towards becoming a better version of myself. I suppose that's the simplest way to describe me: someone who is still becoming.
 
 <div align="center">
 
